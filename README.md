@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Karan Chouhan 👋
 
-<!--
-**karans69/karans69** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | SQL | Excel | Power BI
 
-Here are some ideas to get you started:
+I'm a Computer Science graduate passionate about transforming raw data into meaningful business insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+- **Data Analysis:** Excel, SQL, Data Cleaning
+- **Business Intelligence:** Power BI, Power Query, DAX
+- **Database:** MySQL
+- **Programming:** Python (Basic)
+
+### 📊 Featured Projects
+
+**1. Columbia Asia Hospital – Power BI Dashboard**
+Healthcare operations, patient visits, revenue and performance analysis.
+
+**2. Chinook Music Store – SQL Analysis**
+Customer behavior, sales trends, revenue and retention analysis.
+
+**3. AstroSage Call Center – Excel Dashboard**
+Analysis of 10,000+ call records, customer retention and consultant performance.
+
+### 🎓 Education
+B.Tech in Computer Science  
+Techno International Batanagar | 2020–2024
+
+### 📫 Connect with me
+- LinkedIn: [Your LinkedIn URL]
+- GitHub: https://github.com/karans69
