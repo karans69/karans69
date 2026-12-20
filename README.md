@@ -26,5 +26,5 @@ B.Tech in Computer Science
 Techno International Batanagar | 2020–2024
 
 ### 📫 Connect with me
-- LinkedIn: [Your LinkedIn URL]
+- LinkedIn: https://www.linkedin.com/in/karan-chouhan-82b52a22a?utm_source=share_via&utm_content=profile&utm_medium=member_android
 - GitHub: https://github.com/karans69
